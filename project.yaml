@@ -1,0 +1,20 @@
+---
+apiVersion: argoproj.io/v1alpha1
+kind: AppProject
+metadata:
+  name: group4
+  namespace: env-group4-argocd
+spec:
+  description: Group 4 student project
+
+  sourceNamespaces:
+    - env-group4-argocd
+
+  sourceRepos:
+    - https://github.com/Group4-Dashboard/deployments.git
+
+  destinations:
+    - server: https://kubernetes.default.svc
+      namespace: env-group4-test
+    - server: https://kubernetes.default.svc
+      namespace: env-group4-showcase

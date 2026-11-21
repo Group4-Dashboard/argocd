@@ -4,7 +4,7 @@ kind: Application
 metadata:
   name: group4-showcase
 spec:
-  project: default
+  project: group4
   source:
     repoURL: https://github.com/Group4-Dashboard/deployments.git
     targetRevision: main
