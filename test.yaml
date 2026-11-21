@@ -1,0 +1,18 @@
+---
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: group4-test
+spec:
+  project: default
+  source:
+    repoURL: https://github.com/Group4-Dashboard/deployments.git
+    targetRevision: main
+    path: overlays/test
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: env-group4-test
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
