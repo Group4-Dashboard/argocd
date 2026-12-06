@@ -6,7 +6,7 @@ It tells Argo CD:
 
 - Which deployment repository to monitor
 - Which environment to deploy to
-- Which Argo CD project and permissions to use
+- Which Argo CD project to use
 
 ## Environments
 
@@ -38,6 +38,6 @@ Changes to the `main` branch deploy to **showcase**.
 
 Do not add application manifests to this repository.
 
-- Argo CD `Application` and `AppProject` resources belong here.
+- Argo CD `Application` resources belong here.
 - Application deployment manifests belong in the `deployments` repository.
 - Secrets and access tokens must not be committed to Git.
